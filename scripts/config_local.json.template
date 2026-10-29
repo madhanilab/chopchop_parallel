@@ -1,0 +1,13 @@
+{
+  "PATH": {
+    "PRIMER3": "__REPO__/chopchop/primer3_core",
+    "BOWTIE": "__REPO__/chopchop/bowtie/bowtie",
+    "TWOBITTOFA": "__REPO__/chopchop/twoBitToFa",
+    "TWOBIT_INDEX_DIR": "__REPO__/cna3_genome/2bit",
+    "BOWTIE_INDEX_DIR": "__REPO__/cna3_genome",
+    "ISOFORMS_INDEX_DIR": "/your/full/path/to/ebwt_transcriptome_folder_and_2bit_of_genome",
+    "ISOFORMS_MT_DIR": "/your/full/path/to/vienna_MT_folder",
+    "GENE_TABLE_INDEX_DIR": "__REPO__/cna3_genome"
+  },
+  "THREADS": 1
+}

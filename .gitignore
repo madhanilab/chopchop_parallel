@@ -1,0 +1,11 @@
+# user-created at setup, not distributed
+chopchop/
+env_chopchop/
+cna3_genome/
+
+# driver scratch space (per-gene temp dirs) and outputs
+run/*
+!run/.gitkeep
+
+__pycache__/
+*.pyc
